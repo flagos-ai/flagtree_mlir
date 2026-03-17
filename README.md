@@ -25,10 +25,9 @@ After building, the `.whl` file will appear in the `./dist` directory.
 
 ```bash
 # Install the wheel package (adjust the filename according to the actual one)
-pip install ./dist/flagtree_mlir-0.1.0-cp312-cp312-linux_x86_64.whl --force-reinstall
+pip install ./dist/mlir-0.5.0-cp312-cp312-linux_x86_64.whl --force-reinstall
 
 # Test import
-python -c "import flagtree_mlir"
 python -c "from mlir import ir"
 ```
 
@@ -39,19 +38,20 @@ No error is expected.
 Unzip the wheel package, the content is as below:
 
 ```
-├── flagtree_mlir
-│   ├── bin
-│   ├── include
-│   ├── lib
-│   ├── python_packages
-│   ├── share
-│   └── src
-├── flagtree_mlir-0.1.0.dist-info
+project : flagtree_mlir
+├── mlir-0.5.0.dist-info
 └── mlir
     ├── _mlir_libs
     ├── dialects
     ├── extras
     └── runtime
+    ├── llvm_artifact
+    │   ├── bin
+    │   ├── include
+    │   ├── lib
+    │   ├── python_packages
+    │   ├── share
+    │   └── src
 ```
 
 ## Build Configuration

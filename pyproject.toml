@@ -9,14 +9,14 @@ requires = [
 build-backend = "scikit_build_core.build"
 
 [project]
-name = "flagtree_mlir"
-version = "0.1.0"
+name = "mlir"
+version = "0.5.0"
 description = "LLVM / MLIR runtime packaged as a Python wheel"
 requires-python = ">=3.8"
 
 
 [tool.scikit-build]
-wheel.install-dir = "flagtree_mlir"
+wheel.install-dir = "mlir/llvm_artifact"
 
 cmake.source-dir = "."
 build-dir = "build/cm_build_scikit"
