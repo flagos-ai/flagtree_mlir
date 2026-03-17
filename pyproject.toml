@@ -3,7 +3,7 @@ requires = [
   "scikit-build-core",
   "wheel",
   "pybind11",
-  "nanobind==2.4.0"
+  "nanobind>=2.9"
 ]
 
 build-backend = "scikit_build_core.build"
@@ -22,7 +22,7 @@ cmake.source-dir = "."
 build-dir = "build/cm_build_scikit"
 build.verbose = true
 cmake.args = [
-  "-DLLVM_ENABLE_PROJECTS=mlir;llvm;lld",
+  "-DLLVM_ENABLE_PROJECTS=clang;mlir;llvm;lld",
   "-DLLVM_TARGETS_TO_BUILD=host;NVPTX;AMDGPU",
   "-DCMAKE_BUILD_TYPE=Release",
   "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",

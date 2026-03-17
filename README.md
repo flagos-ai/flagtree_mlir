@@ -1,4 +1,4 @@
-# FLAGTREE-MLIR Build Guide
+# FLAGTREE_MLIR Build Guide
 
 This document describes how to build a wheel package from a specific version of llvm-project.
 
@@ -60,7 +60,7 @@ Our cmake instruction is as below:
 
 ```bash
 cmake -G Ninja -B build -S llvm \
-    -DLLVM_ENABLE_PROJECTS="mlir;llvm;lld" \
+    -DLLVM_ENABLE_PROJECTS="clang;mlir;llvm;lld" \
     -DLLVM_TARGETS_TO_BUILD="host;NVPTX;AMDGPU" \
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \
