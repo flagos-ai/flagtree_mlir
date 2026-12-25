@@ -1,4 +1,4 @@
 [submodule "llvm-project"]
 	path = llvm-project
 	url = https://github.com/FlagTree/llvm-project.git
-	branch = triton-3.5
+	branch = triton_v3.6.x
