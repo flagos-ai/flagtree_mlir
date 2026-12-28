@@ -3,14 +3,14 @@ requires = [
   "scikit-build-core",
   "wheel",
   "pybind11",
-  "nanobind>=2.9"
+  "nanobind>=2.9,<3"
 ]
 
 build-backend = "scikit_build_core.build"
 
 [project]
 name = "mlir"
-version = "0.5.0"
+version = "0.6.0"
 description = "LLVM / MLIR runtime packaged as a Python wheel"
 requires-python = ">=3.8"
 
@@ -22,7 +22,7 @@ cmake.source-dir = "."
 build-dir = "build/cm_build_scikit"
 build.verbose = true
 cmake.args = [
-  "-DLLVM_ENABLE_PROJECTS=clang;mlir;llvm;lld",
+  "-DLLVM_ENABLE_PROJECTS=clang;mlir;llvm;lld;clang-tools-extra",
   "-DLLVM_TARGETS_TO_BUILD=host;NVPTX;AMDGPU",
   "-DCMAKE_BUILD_TYPE=Release",
   "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
@@ -31,7 +31,8 @@ cmake.args = [
   "-DLLVM_ENABLE_LLD=ON",
   "-DLLVM_BUILD_UTILS=ON",
   "-DLLVM_INSTALL_UTILS=ON",
-  "-DMLIR_ENABLE_BINDINGS_PYTHON=ON"]
+  "-DMLIR_ENABLE_BINDINGS_PYTHON=ON",
+  "-DMLIR_ENABLE_CUDA_RUNNER=ON"]
 
 
 
